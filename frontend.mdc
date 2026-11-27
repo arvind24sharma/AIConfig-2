@@ -1,0 +1,11 @@
+---
+description: React and TypeScript component conventions
+globs: src/components/**/*.tsx, src/app/**/*.tsx
+alwaysApply: false
+---
+
+# Component Rules
+- Use named exports (`export function ComponentName`) and define a `ComponentNameProps` TypeScript interface above the component.
+- Default to Server Components; add `"use client"` only when hooks, browser APIs, or event listeners are required.
+- Keep components under 100 lines; extract data-fetching hooks or sub-components when larger.
+- Follow the layout and error-boundary structure in @src/components/example/ExampleCard.tsx.
