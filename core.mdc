@@ -1,0 +1,11 @@
+---
+description: Core engineering guardrails and verification workflow
+alwaysApply: true
+---
+
+# Core Standards
+- **Inspect first:** Search for existing utilities, types, and patterns before creating new files.
+- **Minimal diffs:** Change only what is required for the task; avoid unsolicited refactors or formatting churn.
+- **No placeholders:** Never leave `TODO` comments, mock implementations, or suppressed type errors (`any`, `@ts-ignore`).
+- **Verification:** Run the project's typecheck, linter, and relevant unit tests before finishing a task.
+- **Clarify ambiguity:** If requirements conflict or touch destructive actions (DB drops, auth changes), ask before executing.
